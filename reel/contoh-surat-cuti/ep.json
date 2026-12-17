@@ -1,0 +1,94 @@
+{
+ "teks": "Contoh surat permohonan cuti yang sopan. Simpan dulu. Satu, jenis cuti, jumlah hari, dan tanggalnya. Dua, pekerjaan yang diserahkan ke rekan selama Anda cuti. Tiga, tanggal kembali bekerja. Ajukan jauh hari, sesuai aturan cuti di kantor Anda. Contoh surat kerja berikutnya: surat lamaran kerja. Follow biar tidak ketinggalan.",
+ "rate": "+12%",
+ "gabung": [],
+ "tampil": {
+  "Satu": "1",
+  "Dua": "2",
+  "Tiga": "3"
+ },
+ "out": "contoh-surat-permohonan-cuti",
+ "scenes": [
+  [
+   "1",
+   1,
+   -0.15
+  ],
+  [
+   "2",
+   1,
+   -0.15
+  ],
+  [
+   "3",
+   1,
+   -0.15
+  ],
+  [
+   "contoh",
+   2,
+   -0.15
+  ]
+ ],
+ "keys": {
+  "simpan": [
+   "simpan",
+   1,
+   0
+  ],
+  "jenis": [
+   "jenis",
+   1,
+   0
+  ],
+  "jumlah": [
+   "jumlah",
+   1,
+   0
+  ],
+  "tgl": [
+   "tanggalnya",
+   1,
+   0
+  ],
+  "serah": [
+   "diserahkan",
+   1,
+   0
+  ],
+  "rekan": [
+   "rekan",
+   1,
+   0
+  ],
+  "kembali": [
+   "kembali",
+   1,
+   0
+  ],
+  "ajukan": [
+   "ajukan",
+   1,
+   0
+  ],
+  "follow": [
+   "follow",
+   1,
+   0
+  ],
+  "cta": [
+   "follow",
+   1,
+   0
+  ]
+ },
+ "dings": [
+  "jenis",
+  "jumlah",
+  "tgl",
+  "serah",
+  "kembali",
+  "ajukan",
+  "follow"
+ ]
+}

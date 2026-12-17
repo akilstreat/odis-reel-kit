@@ -1,0 +1,137 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../common.css">
+<style>
+/* label komentar tetap sejak frame 1 */
+.ctab{font-size:22px;font-weight:800;letter-spacing:.06em;background:var(--lime);color:var(--deep);padding:10px 16px;border-radius:12px;white-space:nowrap}
+.ctab b{background:var(--deep);color:var(--lime);border-radius:7px;padding:1px 8px;margin:0 2px}
+/* surat */
+.letter{padding:34px 40px 30px;font-size:25px;line-height:1.5;color:#2a3a3f}
+.letter .meta{display:flex;justify-content:space-between;font-size:20px;font-weight:700;color:#7b8a8d}
+.letter .to{margin-top:16px;font-size:22px;font-weight:700;color:#4b5d61}
+.letter .hi{margin-top:14px;font-weight:600}
+.letter p{margin-top:12px;font-weight:600}
+.letter .ph2{font-family:Consolas,monospace;font-size:.86em;font-weight:700;color:var(--teal);background:#e8f2f2;border-radius:6px;padding:0 5px}
+.mk{background-image:linear-gradient(transparent 8%,var(--lime) 8%,var(--lime) 92%,transparent 92%);background-repeat:no-repeat;background-size:0% 100%;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 3px;border-radius:4px}
+.num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--deep);color:var(--lime);font-size:20px;font-weight:800;margin-right:8px;vertical-align:2px}
+.letter .sig{margin-top:16px;font-weight:600}
+.letter .sig b{display:block;margin-top:34px;font-family:Consolas,monospace;font-size:22px;color:var(--teal)}
+/* zoom kalimat */
+.zoom{padding:36px 40px;font-size:40px;font-weight:700;line-height:1.42;color:#1f2b33}
+.zoom .ph2{font-family:Consolas,monospace;font-size:.8em;font-weight:700;color:var(--teal);background:#e8f2f2;border-radius:8px;padding:0 8px}
+.zoom .ph2.lit{background:var(--deep);color:var(--lime)}
+.zoom .tag{font-size:21px;font-weight:800;letter-spacing:.12em;color:var(--teal);margin-bottom:14px}
+.law{text-align:center;font-size:22px;font-weight:700;color:var(--mist)}
+.sc.l .law,.sc.y .law{color:#3f6b70}
+.strike{padding:26px 32px;font-size:27px;line-height:1.45;font-weight:600;color:#9aa5a7;position:relative}
+.strike .x{position:absolute;left:24px;right:24px;top:60%;height:7px;border-radius:4px;background:var(--bad);transform-origin:left;transform:scaleX(0) rotate(-4deg)}
+.strike .tg2{font-size:20px;font-weight:800;letter-spacing:.1em;color:var(--bad);margin-bottom:8px}
+/* lima surat */
+.fan{display:flex;justify-content:center;gap:14px}
+.mini{width:140px;height:196px;border-radius:12px;background:#fff;padding:14px 12px;box-shadow:0 20px 40px rgba(0,0,0,.4);display:flex;flex-direction:column}
+.mini .l1{height:7px;border-radius:4px;background:#ece8de;margin-top:9px}
+.mini .l1.hl2{background:var(--lime)}
+.mini span{margin-top:auto;font-size:17px;font-weight:800;line-height:1.15;color:var(--teal);text-align:center}
+.word span{font-size:150px;padding:22px 40px 30px}
+.stw{display:flex;justify-content:center}
+.stw .stamp{position:relative;font-size:40px;padding:18px 30px;border-radius:18px;transform:rotate(-3deg)}
+.sc.y .cap{color:var(--deep)}
+.sc.y .cap .hl{color:var(--lime);background:var(--deep);border-radius:.14em;padding:0 .14em}
+.zoom{font-size:46px}
+.law2{text-align:center;font-size:25px;font-weight:700;line-height:1.4;color:#3f6b70}
+
+.series{white-space:nowrap}
+.zoom{font-size:52px!important;padding:44px 46px!important}
+.sc.y .stw .stamp{background:var(--deep);color:var(--lime)}
+#s1 .kick{top:350px}
+#s1 .big{top:392px;font-size:72px}
+#s1 .letter{top:575px}
+#s1 .stw{top:1235px}
+#s2 .kick,#s3 .kick,#s4 .kick{top:360px}
+#s2 .zoom,#s3 .zoom,#s4 .zoom{top:420px}
+#s2 .chips,#s3 .chips{top:860px}
+#s4 .stw{top:820px}
+#s4 .law2{top:960px}
+#s5 .kick{top:360px}
+#s5 .big{top:408px;font-size:80px}
+#s5 .nx{top:690px}
+#s5 .pill{top:1110px}
+#s5 .disc{top:1230px}
+.nx{position:absolute;overflow:hidden;padding:30px 36px;height:360px}
+.nx h4{font-size:30px;font-weight:800;color:var(--teal)}
+.nx .l1{height:14px;border-radius:7px;background:#ece8de;margin-top:20px}
+.sc.l .stw .stamp,.sc.y .stw .stamp{box-shadow:0 14px 30px rgba(6,42,49,.25)}
+.stw .stamp{font-size:36px}
+html.v-feed #s1 .kick{top:140px}
+html.v-feed #s1 .big{top:180px}
+html.v-feed #s1 .letter{top:350px;padding:24px 40px 20px;font-size:23px}
+html.v-feed .letter .sig b{margin-top:16px}
+html.v-feed #s1 .stw{top:1040px}
+html.v-feed #s2 .kick,html.v-feed #s3 .kick,html.v-feed #s4 .kick,html.v-feed #s5 .kick{top:150px}
+html.v-feed #s2 .zoom,html.v-feed #s3 .zoom,html.v-feed #s4 .zoom{top:200px}
+html.v-feed #s2 .chips,html.v-feed #s3 .chips{top:640px}
+html.v-feed #s4 .stw{top:600px}
+html.v-feed #s4 .law2{top:740px}
+html.v-feed #s5 .big{top:196px}
+html.v-feed #s5 .nx{top:440px}
+html.v-feed #s5 .pill{top:860px}
+html.v-feed #s5 .disc{top:980px}
+</style></head><body>
+<div id="bg"></div><div id="bgL"></div><div id="bgY"></div><div id="grid"></div>
+<div class="top"><img class="dk" src="../logo_white.png"><img class="lt" src="../logo_teal.png"><span class="series">CONTOH SURAT KERJA · <b>CUTI</b></span></div>
+
+<section class="sc l" id="s1"><div class="st">
+  <div class="kick a" data-d="0">CONTOH SURAT PERMOHONAN CUTI</div>
+  <div class="big a" data-d="0">Surat cuti yang <span class="hl">sopan</span></div>
+  <div class="card letter a" data-d="0">
+    <div class="meta"><span>[KOTA], [TANGGAL]</span><span>Perihal: Permohonan Cuti</span></div>
+    <div class="to">Kepada Yth. Bapak/Ibu [NAMA ATASAN]<br>[NAMA PERUSAHAAN]</div>
+    <div class="hi">Dengan hormat,</div>
+    <p><span class="num">1</span><span class="mk" data-t="0.6">Saya mengajukan <span class="ph2">[JENIS CUTI]</span> selama <span class="ph2">[JUMLAH]</span> hari kerja, pada <span class="ph2">[TANGGAL MULAI]</span> sampai <span class="ph2">[TANGGAL SELESAI]</span>.</span></p>
+    <p><span class="num">2</span><span class="mk" data-t="1.1">Selama cuti, pekerjaan saya serahkan kepada <span class="ph2">[NAMA REKAN]</span>.</span></p>
+    <p><span class="num">3</span><span class="mk" data-t="1.6">Saya kembali bekerja pada <span class="ph2">[TANGGAL MASUK]</span>.</span></p>
+    <p>Mohon persetujuan Bapak/Ibu. Atas perhatiannya, saya ucapkan terima kasih.</p>
+    <div class="sig">Hormat saya,<b>[NAMA LENGKAP]</b></div>
+  </div>
+  <div class="stw"><div class="stamp pop" data-key="simpan">Simpan dulu</div></div>
+</div></section>
+
+<section class="sc d" id="s2"><div class="st">
+  <div class="kick a" data-d="0">KALIMAT 1</div>
+  <div class="card zoom a" data-d="0">Saya mengajukan <span class="ph2" data-on="jenis">[JENIS CUTI]</span> selama <span class="ph2" data-on="jumlah">[JUMLAH]</span> hari kerja, pada <span class="ph2" data-on="tgl">[TANGGAL MULAI]</span> sampai <span class="ph2" data-on="tgl">[TANGGAL SELESAI]</span>.</div>
+  <div class="chips"><span class="k" data-key="jenis">Jenis cuti</span><span class="k" data-key="jumlah">Jumlah hari</span><span class="k" data-key="tgl">Tanggalnya</span></div>
+</div></section>
+
+<section class="sc l" id="s3"><div class="st">
+  <div class="kick a" data-d="0">KALIMAT 2</div>
+  <div class="card zoom a" data-d="0">Selama cuti, pekerjaan saya <span class="ph2" data-on="serah">serahkan</span> kepada <span class="ph2" data-on="rekan">[NAMA REKAN]</span>.</div>
+  <div class="chips"><span class="k" data-key="serah">Serah terima</span><span class="k" data-key="rekan">Rekan pengganti</span></div>
+</div></section>
+
+<section class="sc y" id="s4"><div class="st">
+  <div class="kick a" data-d="0">KALIMAT 3</div>
+  <div class="card zoom a" data-d="0">Saya kembali bekerja pada <span class="ph2" data-on="kembali">[TANGGAL MASUK]</span>.</div>
+  <div class="stw"><div class="stamp pop" data-key="ajukan">Ajukan jauh hari</div></div>
+  <div class="law2 a" data-d="1.2">Ikuti aturan cuti di kantor Anda:<br>jatah, tenggat, dan alur persetujuan</div>
+</div></section>
+
+<section class="sc d" id="s5"><div class="st">
+  <div class="kick a" data-d="0">CONTOH SURAT KERJA BERIKUTNYA</div>
+  <div class="big split" data-d=".05">Surat <span class="hl">lamaran kerja</span></div>
+  <div class="card nx a" data-d=".4"><h4>Perihal: Lamaran Pekerjaan</h4><div class="l1" style="width:90%"></div><div class="l1" style="width:76%"></div><div class="l1" style="width:84%"></div><div class="l1" style="width:60%"></div><div class="lock">SEGERA TAYANG</div></div>
+  <div class="pill k" data-key="follow"><span>Follow <b>@orcadigitalsolution</b></span></div>
+  <div class="disc a" data-d="1.0">Contoh, bukan nasihat hukum. Sesuaikan dengan aturan perusahaan Anda.</div>
+</div></section>
+
+<div id="flash"></div>
+<div id="sub"></div>
+<script>
+window.extra = t => {
+  document.querySelectorAll('#s1 .mk').forEach(m => {
+    const p = Math.min(1, Math.max(0, (t - parseFloat(m.dataset.t)) / 0.45));
+    m.style.backgroundSize = (100 * (1 - Math.pow(1 - p, 3))) + '% 100%';
+  });
+};
+</script>
+<script src="../common.js"></script>
+</body></html>

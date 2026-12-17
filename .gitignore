@@ -1,0 +1,10 @@
+_output/
+__pycache__/
+*.wav
+*.mp3
+*.mp4
+musik/katalog.json
+reel/*/words.json
+.env
+*.key
+keys*.json
