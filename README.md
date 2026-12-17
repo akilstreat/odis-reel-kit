@@ -57,6 +57,7 @@ python audit_zona_aman.py video.mp4 8 tt
 
 ## Lisensi dan aset
 
+- Kode di repo ini memakai **lisensi MIT** (lihat `LICENSE`).
 - Font **Plus Jakarta Sans** memakai SIL Open Font License 1.1 (lihat `fonts/OFL.txt`).
 - Logo ODIS di `reel/logo_*.png` adalah merek Orca Digital Solution. Ganti dengan logo Anda sendiri bila memakai kit ini.
 - Isi contoh (surat cuti) bersifat umum dan bukan nasihat hukum ketenagakerjaan.
